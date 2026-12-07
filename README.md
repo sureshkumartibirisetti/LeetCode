@@ -157,6 +157,7 @@ Feel free to explore and learn from this repository, and I hope it helps you on 
 | [1510-find-lucky-integer-in-an-array](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/1510-find-lucky-integer-in-an-array) |
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 | [3353-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3353-existence-of-a-substring-in-a-string-and-its-reverse) |
+| [3945-digit-frequency-score](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -243,6 +244,7 @@ Feel free to explore and learn from this repository, and I hope it helps you on 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3600-find-the-k-th-character-in-string-game-i) |
 | [3601-find-the-k-th-character-in-string-game-ii](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3601-find-the-k-th-character-in-string-game-ii) |
+| [3945-digit-frequency-score](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
