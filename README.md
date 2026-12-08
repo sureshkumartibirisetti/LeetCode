@@ -140,6 +140,7 @@ Feel free to explore and learn from this repository, and I hope it helps you on 
 | [3490-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3490-find-the-maximum-length-of-valid-subsequence-i) |
 | [3491-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3491-find-the-maximum-length-of-valid-subsequence-ii) |
 | [3668-restore-finishing-order](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3668-restore-finishing-order/) | Easy |
+| [3701-compute-alternating-sum](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Hash Table
@@ -229,6 +230,7 @@ Feel free to explore and learn from this repository, and I hope it helps you on 
 | [3498-reverse-degree-of-a-string](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3566-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3566-find-the-sequence-of-strings-appeared-on-the-screen) |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3600-find-the-k-th-character-in-string-game-i) |
+| [3701-compute-alternating-sum](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Math
