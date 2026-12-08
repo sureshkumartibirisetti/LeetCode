@@ -139,6 +139,7 @@ Feel free to explore and learn from this repository, and I hope it helps you on 
 | [3334-apple-redistribution-into-boxes](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3334-apple-redistribution-into-boxes) |
 | [3490-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3490-find-the-maximum-length-of-valid-subsequence-i) |
 | [3491-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3491-find-the-maximum-length-of-valid-subsequence-ii) |
+| [3668-restore-finishing-order](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -157,6 +158,7 @@ Feel free to explore and learn from this repository, and I hope it helps you on 
 | [1510-find-lucky-integer-in-an-array](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/1510-find-lucky-integer-in-an-array) |
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 | [3353-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/sureshkumartibirisetti/LeetCode/tree/master/3353-existence-of-a-substring-in-a-string-and-its-reverse) |
+| [3668-restore-finishing-order](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3945-digit-frequency-score](https://github.com/sureshkumartibirisetti/LeetCode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
